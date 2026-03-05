@@ -1,0 +1,730 @@
+# Copyright (C) 2026 LegacyThemes
+# This file is distributed under the GNU General Public License v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Legacy Cleaning Company 0.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/legacy-cleaning-company\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-02-14T07:16:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: legacy-cleaning-company\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Legacy Cleaning Company"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.legacytheme.net/products/legacy-cleaning-company"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "The Legacy Cleaning Company delivers a modern, luxurious, and multipurpose solution designed specifically for Cleaning Services businesses that want a strong digital presence. Whether you run a Cleaning Company, operate as a Cleaning Contractor, or manage a full- service cleaning agency, this theme provides everything needed to attract and convert customers effortlessly.Built with a minimal, elegant, and sophisticated layout, the theme maintains a clean and professional appearance that reflects trust and quality. The visually beautiful, retina ready, and responsive design ensures flawless performance across all devices, making it completely mobile friendly. The theme is developer- friendly, created using bootstrap, optimized codes, and clean code to guarantee a faster page load time and reliable performance. With secure and clean code, businesses can operate confidently while offering users a smooth, user-friendly browsing experience. Its interactive, animated, and stunning sections keep visitors engaged and encourage action. Legacy Cleaning Company includes powerful Customization Options and advanced personalization options, allowing you to tailor colors, layouts, and content effortlessly. Key elements like an eye-catching Banner, a professional Team section, a compelling testimonial section, and strategically placed Call to Action Button (CTA) help boost credibility and lead generation. Integrated social media support strengthens brand visibility and engagement. Designed to be agency friendly, translation ready, and fully multipurpose, the theme adapts seamlessly to different business needs. Built-in shortcodes simplify content management, while its modern and clean aesthetic enhances brand value. Overall, the Legacy Cleaning Company offers a powerful, flexible, and luxurious website solution for cleaning professionals aiming to stand out and grow online."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "LegacyThemes"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.legacytheme.net"
+msgstr ""
+
+#: functions.php:46
+msgid "Banner"
+msgstr ""
+
+#: functions.php:53
+#: patterns/footer.php:36
+#: patterns/header.php:92
+msgid "Services"
+msgstr ""
+
+#: patterns/404.php
+msgctxt "Pattern title"
+msgid "404"
+msgstr ""
+
+#: patterns/404.php:11
+msgid "404"
+msgstr ""
+
+#: patterns/404.php:15
+msgid "Page Not Found"
+msgstr ""
+
+#: patterns/404.php:19
+msgid "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable."
+msgstr ""
+
+#: patterns/404.php:25
+msgid "Back to Homepage"
+msgstr ""
+
+#: patterns/archive-title.php
+msgctxt "Pattern title"
+msgid "Archive Title"
+msgstr ""
+
+#: patterns/archive.php
+msgctxt "Pattern title"
+msgid "Archive"
+msgstr ""
+
+#: patterns/archive.php:53
+#: patterns/index.php:53
+msgid "No posts found in this category."
+msgstr ""
+
+#: patterns/archive.php:57
+#: patterns/index.php:57
+msgid "Try browsing other categories or check out our latest content."
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:23
+msgid "useful links"
+msgstr ""
+
+#: patterns/footer.php:28
+msgid "About us"
+msgstr ""
+
+#: patterns/footer.php:32
+#: patterns/header.php:94
+msgid "Portfolio"
+msgstr ""
+
+#: patterns/footer.php:40
+#: patterns/header.php:96
+msgid "Blogs"
+msgstr ""
+
+#: patterns/footer.php:49
+msgid "Others"
+msgstr ""
+
+#: patterns/footer.php:54
+msgid "Careers"
+msgstr ""
+
+#: patterns/footer.php:58
+msgid "Privacy Policy"
+msgstr ""
+
+#: patterns/footer.php:62
+msgid "Products"
+msgstr ""
+
+#: patterns/footer.php:66
+msgid "Awards"
+msgstr ""
+
+#: patterns/footer.php:75
+msgid "FAQs"
+msgstr ""
+
+#: patterns/footer.php:80
+msgid "Is there a grace period for late arrivals?"
+msgstr ""
+
+#: patterns/footer.php:81
+#: patterns/footer.php:87
+#: patterns/footer.php:93
+#: patterns/footer.php:99
+msgid "Trusted Experience There are many variations of passages of Lorem Ipsum available."
+msgstr ""
+
+#: patterns/footer.php:86
+msgid "How far in advance should I book?"
+msgstr ""
+
+#: patterns/footer.php:92
+msgid "What services do you offer?"
+msgstr ""
+
+#: patterns/footer.php:98
+msgid "Do I need a permit for my CA?"
+msgstr ""
+
+#: patterns/footer.php:107
+msgid "Gallery"
+msgstr ""
+
+#: patterns/footer.php:144
+msgid "© 2026 Legacy Cleaning Company. Designed by LegacyThemes. All rights reserved."
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php:25
+msgid "Location"
+msgstr ""
+
+#: patterns/header.php:29
+msgid "New market Sandigo - California"
+msgstr ""
+
+#: patterns/header.php:45
+msgid "Mail"
+msgstr ""
+
+#: patterns/header.php:49
+msgid "cleaning@example.com"
+msgstr ""
+
+#: patterns/header.php:65
+msgid "Call Us"
+msgstr ""
+
+#: patterns/header.php:69
+msgid "+123 (4567) 890"
+msgstr ""
+
+#: patterns/header.php:77
+msgid "donate Now"
+msgstr ""
+
+#: patterns/header.php:88
+msgid "Home"
+msgstr ""
+
+#: patterns/header.php:90
+msgid "Pages"
+msgstr ""
+
+#: patterns/header.php:98
+msgid "Contact Us"
+msgstr ""
+
+#: patterns/hero-banner.php
+msgctxt "Pattern title"
+msgid "Hero Banner"
+msgstr ""
+
+#: patterns/hero-banner.php:19
+#: patterns/hero-banner.php:51
+#: patterns/hero-banner.php:83
+msgid "Natural Environment"
+msgstr ""
+
+#: patterns/hero-banner.php:24
+#: patterns/hero-banner.php:56
+#: patterns/hero-banner.php:88
+msgid "Cleaning High Quality Services"
+msgstr ""
+
+#: patterns/hero-banner.php:28
+#: patterns/hero-banner.php:60
+#: patterns/hero-banner.php:92
+msgid "Lorem Ipsum"
+msgstr ""
+
+#: patterns/hero-banner.php:28
+#: patterns/hero-banner.php:60
+#: patterns/hero-banner.php:92
+msgid "is simply dummy text of the printing and typesetting industry."
+msgstr ""
+
+#: patterns/hero-banner.php:33
+#: patterns/hero-banner.php:65
+#: patterns/hero-banner.php:97
+msgid "Lets Talk"
+msgstr ""
+
+#: patterns/homepage-blog.php
+msgctxt "Pattern title"
+msgid "Homepage Blog"
+msgstr ""
+
+#: patterns/homepage-blog.php:11
+msgid "Our Latest Blogs"
+msgstr ""
+
+#: patterns/index-header-image.php
+msgctxt "Pattern title"
+msgid "Index Header Image"
+msgstr ""
+
+#: patterns/index-header-image.php:14
+msgid "blog"
+msgstr ""
+
+#: patterns/index.php
+msgctxt "Pattern title"
+msgid "Index"
+msgstr ""
+
+#: patterns/page-title.php
+msgctxt "Pattern title"
+msgid "Page Title"
+msgstr ""
+
+#: patterns/search-result.php
+msgctxt "Pattern title"
+msgid "Search Result"
+msgstr ""
+
+#: patterns/search.php
+msgctxt "Pattern title"
+msgid "Search"
+msgstr ""
+
+#: patterns/search.php:15
+msgid "Try searching for something else or refine your search terms below."
+msgstr ""
+
+#: patterns/search.php:31
+msgid "."
+msgstr ""
+
+#: patterns/search.php:59
+msgid "Sorry, but nothing matched your search terms."
+msgstr ""
+
+#: patterns/search.php:63
+msgid "Try different keywords or browse our latest content below."
+msgstr ""
+
+#: patterns/services.php
+msgctxt "Pattern title"
+msgid "Services"
+msgstr ""
+
+#: patterns/services.php:16
+msgid "About with us"
+msgstr ""
+
+#: patterns/services.php:20
+msgid "Building Greener"
+msgstr ""
+
+#: patterns/services.php:20
+msgid "Future Together"
+msgstr ""
+
+#: patterns/services.php:20
+msgid "Protect."
+msgstr ""
+
+#: patterns/services.php:34
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley arcu mauris duis diam, many variations.Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+msgstr ""
+
+#: patterns/services.php:39
+msgid "Online"
+msgstr ""
+
+#: patterns/services.php:39
+msgid "Schedule"
+msgstr ""
+
+#: patterns/services.php:43
+msgid "25 Year Of"
+msgstr ""
+
+#: patterns/services.php:43
+msgid "Experience"
+msgstr ""
+
+#: patterns/services.php:49
+msgid "About Us"
+msgstr ""
+
+#: patterns/services.php:64
+msgid "Jane Cooper"
+msgstr ""
+
+#: patterns/services.php:68
+msgid "Co Founder"
+msgstr ""
+
+#: patterns/services.php:68
+msgid "CEO"
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:10
+msgid "Search"
+msgstr ""
+
+#: patterns/sidebar.php:18
+msgid "About"
+msgstr ""
+
+#: patterns/sidebar.php:22
+msgid "Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown prmontserrat took a galley of type and scrambled it to make a type specimen book."
+msgstr ""
+
+#: patterns/sidebar.php:26
+msgid "Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown prmontserrat took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+msgstr ""
+
+#: patterns/sidebar.php:32
+msgid "Archive"
+msgstr ""
+
+#: patterns/sidebar.php:40
+msgid "Categories"
+msgstr ""
+
+#: patterns/sidebar.php:48
+msgid "Recent Posts"
+msgstr ""
+
+#: patterns/sidebar.php:56
+msgid "Tags"
+msgstr ""
+
+#: patterns/sidebar.php:64
+msgid "Social Icons"
+msgstr ""
+
+#: patterns/single-post-left-sidebar.php
+msgctxt "Pattern title"
+msgid "Single Post Left Sidebar"
+msgstr ""
+
+#: patterns/single.php
+msgctxt "Pattern title"
+msgid "Single"
+msgstr ""
+
+#: styles/blue.json
+msgctxt "Style variation name"
+msgid "Blue"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Slidebg"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Tertiary"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Fourth"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Heading"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Body"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Light Gray"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Success"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Warning"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Error"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Color name"
+msgid "Transparent"
+msgstr ""
+
+#: styles/blue.json
+#: styles/green.json
+#: styles/pink.json
+#: styles/red.json
+#: styles/yellow.json
+#: theme.json
+msgctxt "Gradient name"
+msgid "Secondary Gradient"
+msgstr ""
+
+#: styles/green.json
+msgctxt "Style variation name"
+msgid "Green"
+msgstr ""
+
+#: styles/pink.json
+msgctxt "Style variation name"
+msgid "Pink"
+msgstr ""
+
+#: styles/red.json
+msgctxt "Style variation name"
+msgid "Red"
+msgstr ""
+
+#: styles/yellow.json
+msgctxt "Style variation name"
+msgid "Yellow"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Clip"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary Duotone"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Dark Duotone"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Just Another Hand"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "IM Fell Double Pica SC"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XX Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XXX Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XXXX Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XX Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XXX Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
